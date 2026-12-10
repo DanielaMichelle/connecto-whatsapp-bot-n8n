@@ -4,7 +4,7 @@ Bot de WhatsApp con IA para negocios locales, construido en n8n.
 
 > **Demo con caso ficticio.** El ejemplo es "Estudio Kuyay Pilates", un negocio inventado para mostrar cómo funciona. No es un cliente real y este repositorio no contiene datos de clientes.
 
-<!-- Video de la demo: pegar aquí el enlace (YouTube, no listado) -->
+**Video de la demo:** https://youtu.be/MSAyIEoM4ik
 
 ## Qué hace
 
