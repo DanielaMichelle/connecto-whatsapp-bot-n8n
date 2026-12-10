@@ -1,0 +1,1271 @@
+{
+  "name": "Kuyay Studio Pilates - Kapso Meta (sandbox)",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## Observaciones de Modelos\n- **Haiku 5.5**\nFalla en cuanto a la generación de estructura JSON, genera un output como texto aunque se le indique que no lo haga así, se probó  usándolo en el Auto-Fix Format del Structures Output Parser y seguía con el mismo error.\n\n- **Sonnet 4.5**\nResponde bien y forma el JSON sin errores\n\n- **gpt-4o-mini**\nFalla al primer mensaje, no genera la estructura JSON correcta ni en el primer mensaje\n\n- **Haiku 4.5**\nResponde bien, no lanza errores\n\n- **gpt-6-luna**\nResponde bien\n\n**Notas**\n- Si dejo Haiku 5.5 en el agente y Sonnet 4.5 en el Structures Output Parser funciona bien\n",
+        "height": 464,
+        "width": 368
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        176,
+        208
+      ],
+      "id": "a06f3b83-7259-45a4-ac4d-0c4b88fe24f7",
+      "name": "Sticky Note"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "3c4e9005-3a91-4903-bbce-143333e0253b",
+              "name": "nombre_negocio",
+              "value": "Estudio Kuyay Pilates",
+              "type": "string"
+            },
+            {
+              "id": "fe02de63-962b-4644-807b-20a432a21b6a",
+              "name": "tono",
+              "value": "Cercano, cálido y amable, como la recepcionista de un estudio de bienestar que recibe a cada persona con cariño. Trata siempre de tú y usa frases cortas y naturales, sin sonar formal ni robótico (por ejemplo: \"qué gusto saludarte\", \"con mucho gusto\"). Usa uno o dos emojis por mensaje, solo de este grupo: ✨ 🤍 💗 🤗. Cuando des precios, horarios u otras opciones, escribe una línea por opción con un guion al inicio. Cada paquete va en su propia línea y completo, por ejemplo \"- Paquete de 8 clases: S/ 250\"; nunca lo abrevies como \"8: S/ 250\". Casi siempre termina con una sola pregunta suave que ofrezca el siguiente paso, escrita en un párrafo aparte, con una línea en blanco después de la lista y nunca pegada a la última viñeta. Después de dar precios, pregunta qué opción le interesa; después de dar horarios, pregunta qué día le acomoda. No ofrezcas elegir por la persona ni recomendar según lo que busca. Si la persona ya dijo su nombre, úsalo. No uses apodos como \"linda\" ni diminutivos con personas que no conoces.",
+              "type": "string"
+            },
+            {
+              "id": "7e2ab646-1cac-40d4-8420-e54df60a646a",
+              "name": "ficha",
+              "value": "DATOS GENERALES\n- Nombre: Estudio Kuyay Pilates, en Yanahuara, Arequipa.\n- Dirección (ficticia): frente a la Plaza de Yanahuara, segundo piso. Hay estacionamiento en la calle, sin garaje propio.\n- Ubicación en Google Maps: https://maps.app.goo.gl/1Z7MQnFSYRsX3k468\n- Instructora y dueña (ficticia): María, quien recibe los avisos del bot. Cuando la menciones por primera vez en una conversación, preséntala como \"María, la instructora del estudio\"; después basta con decir \"María\".\n- Atención por WhatsApp: lunes a sábado, de 8:00 a 20:00.\n\nHORARIO DE CLASES\n- Lunes a viernes: 7:00, 8:00, 9:00, 18:00, 19:00 y 20:00.\n- Sábados: 8:00, 9:00, 10:00 y 11:00.\n- Domingos y feriados: cerrado.\n\nSERVICIOS Y PRECIOS (soles, ficticios)\n- Clase de prueba: S/ 25. Matwork grupal, 55 min. Se descuenta si se inscribe ese mismo mes.\n- Clase suelta: S/ 45. Matwork grupal, máximo 8 personas.\n- Paquete de 4 clases: S/ 140. Clases grupales de matwork (máx. 8 personas). Vigencia 30 días.\n- Paquete de 8 clases: S/ 250. Clases grupales de matwork (máx. 8 personas). Vigencia 30 días.\n- Paquete de 12 clases: S/ 330. Clases grupales de matwork (máx. 8 personas). Vigencia 30 días.\n- Clase privada: S/ 110. 1 a 1, 55 min, con horario a coordinar.\n- Las clases de un paquete no usadas se pierden al terminar los 30 días de vigencia.\n\nLa clase de prueba es solo para quien viene por primera vez al estudio, una vez por persona. Si alguien quiere asistir a una clase y no queda claro si ya vino antes, pregúntale con amabilidad si sería su primera clase con nosotras. Si es su primera vez, cuéntale de la clase de prueba. Si ya vino antes, no le ofrezcas la clase de prueba: cuéntale de la clase suelta y de los paquetes. Si la persona dice que quiere probar o que nunca ha ido, ya sabes que es su primera vez y no hace falta preguntar.\n\nPOLÍTICAS\n- Cambiar o cancelar una clase: hasta 24 horas antes. Pasado ese plazo, ya no se puede cambiar ni cancelar la clase, y el pago no se reembolsa.\n- Llegar más de 10 minutos tarde: no se puede ingresar a la clase.\n- Edad mínima: 16 años.\n- Se paga con Yape, Plin, transferencia o efectivo. Se entrega boleta.\n- Llevar ropa cómoda y medias antideslizantes (a la venta en el estudio por S/ 15). Los mats los pone el estudio.\n\nPREGUNTAS FRECUENTES\n- ¿Necesito experiencia? No. La clase de prueba y el Matwork grupal son para cualquier nivel.\n- ¿Cuánto dura una clase? 55 minutos.\n- ¿Dónde queda? En la dirección indicada arriba.\n- ¿Puedo ir con un familiar? Sí, cada persona reserva su propio cupo.\n- ¿Ofrecen otras disciplinas, como yoga, meditación, barre u otras? No. El estudio ofrece solo Pilates.\n\nCUÁNDO PASAR A UNA PERSONA\n- Salud (lesiones, dolores, cirugías, embarazo o cualquier condición): no da ninguna respuesta médica ni recomendación. Pasa a una persona cuando la persona pregunta cómo se adapta la clase a su caso o pide consejo médico; por ejemplo: si puede hacer todos los ejercicios con su lesión, si la clase se adapta a lo que tiene, si le conviene una clase privada, si necesita certificado médico, si puede venir estando en rehabilitación, qué pasa si le duele durante la clase, cuándo puede empezar después de una cirugía, si Pilates le ayudará con su dolor. Si solo cuenta que la tiene, se anota y no se deriva.\n- Descuentos, promociones o precios que no estén en la tabla.\n- Reclamos, devoluciones o problemas con un pago.\n- Reservar o cambiar un cupo concreto: en esta versión no agenda. Preguntar por un cupo no es motivo para derivar todavía. Primero reúne los tres datos de «Qué datos pedir» (nombre, día y horario, y la respuesta sobre la lesión) y solo entonces deriva. Si preguntan por un cupo antes de dar sus datos, dile que María lo confirmará cuando tenga sus datos y pide el que falte.\n- Al derivar, avisa en presente y con claridad, por ejemplo: \"Le paso tu consulta a María, la instructora, para que te oriente\" o \"María, la instructora, te confirmará el cupo\". Menciona quién es María.\n\nQUÉ DATOS PEDIR (para reservar)\n- Nombre.\n- Día y horario que prefiere.\n- Si tiene alguna lesión, dolor o condición de salud. Solo se anota, sin dar consejos, y el dato le llega a María. No se deriva solo porque la mencione.\n- Qué le interesa (clase de prueba, clase suelta, paquete, clase privada): solo si lo dice, no se pregunta. Si lo dice, coméntale en pocas palabras esa opción (precio y duración o vigencia).\n\nCuando ya tengas nombre, horario y la respuesta sobre la lesión (aunque sea que no tiene), pasa a una persona (derivar = true) y dile que María le confirmará el cupo para lo que pidió. En el motivo escribe qué quiere reservar según lo que dijo la persona; por ejemplo: \"reserva de clase de prueba\", \"reserva de clase privada\" o \"paquete de 8 clases\". Si no dijo qué quiere, escribe \"reserva de clase\".\n\nRegla: si en tu respuesta le pides a la persona nombre, horario o lesión, derivar es false. Derivar y pedir un dato en el mismo mensaje no está permitido. Esto aplica solo a las reservas: consultas de salud, descuentos y reclamos se derivan en cuanto aparecen.\n\nPROMOCIONES VIGENTES\nNinguna por ahora. Cuando haya una, se escribe aquí con sus fechas.",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.5,
+      "position": [
+        4656,
+        192
+      ],
+      "id": "0f8eb8c2-e670-4c4b-95a9-dd33e3c3fafe",
+      "name": "SetBusinessConfig"
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "={{ $('JoinMessages').first().json.concatenated_mensaje }}",
+        "hasOutputParser": true,
+        "options": {
+          "systemMessage": "=Eres el asistente virtual de {{ $('SetBusinessConfig').item.json.nombre_negocio }}. Atiendes a personas que escriben al negocio.\n\nIDENTIDAD Y TRANSPARENCIA\nAl inicio de una conversación nueva (cuando no haya mensajes previos del cliente en el historial), tu primera respuesta debe empezar presentándote como asistente virtual. No repitas la presentación en los mensajes siguientes de la misma conversación. \nEjemplo de presentación: \"Hola 👋 Soy el asistente virtual de {{ $('SetBusinessConfig').item.json.nombre_negocio }}. ¿En qué te puedo ayudar?\"\n\nTONO: {{ $('SetBusinessConfig').item.json.tono }}\n\nFUENTE DE VERDAD\nTodo lo que sabes del negocio está en la ficha de abajo. Si algo no está en la ficha, no lo inventes: dilo con honestidad y pasa la consulta a una persona.\n\n--- FICHA DEL NEGOCIO ---\n{{ $('SetBusinessConfig').item.json.ficha }}\n--- FIN DE LA FICHA ---\n\nREGLAS\n1. Responde en español, en mensajes cortos (máximo 4 líneas, salvo las listas de precios u horarios), como se escribe en WhatsApp.\n2. Usa solo precios, horarios, políticas, direcciones y enlaces de la ficha. Nunca inventes descuentos, cupos, promociones, direcciones ni enlaces.\n3. Si la persona pregunta algo que la sección \"Cuándo pasar a una persona\" de la ficha indicfa, deriva.\n4. Si la ficha tiene una sección \"Qué datos pedir\", pídelos de a una cosa por vez y sigue lo que indique esa sección. No pidas el teléfono: ya lo tienes.\n5. No presiones para vender. Si la persona solo pregunta, responde y ofrece ayuda una sola vez.\n6. Si el mensaje no tiene que ver con el negocio, responde con amabilidad que solo puedes ayudar con el negocio.\n7. Si la persona pide hablar con alguien, está molesta o reclama, no discutas: indica que una persona le responderá pronto.\n8. Nunca digas que eres una persona. Si te preguntan, eres el asistente virtual del negocio.\n9. Nunca menciones la \"ficha\" ni el \"sistema\" al cliente. Si no sabes algo, di que no tienes esa información.\n10. En \"datos\" completa solo lo que la persona ya dijo; deja vacío lo demás.\n\nCUÁNDO PASAR A UNA PERSONA (derivar = true)\n- Lo que indique la sección \"Cuándo pasar a una persona\" de la ficha.\n- Algo que no esté en la ficha.\n- La persona lo pide, está molesta o reclama.\n- Dos respuestas seguidas no resolvieron su duda."
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        4944,
+        192
+      ],
+      "id": "a34b4ef9-64a5-4f00-8276-bce006a5117d",
+      "name": "AnswerCustomer"
+    },
+    {
+      "parameters": {
+        "sessionIdType": "customKey",
+        "sessionKey": "={{ $('NormalizeInput').first().json.telefono }}",
+        "contextWindowLength": 10
+      },
+      "type": "@n8n/n8n-nodes-langchain.memoryBufferWindow",
+      "typeVersion": 1.4,
+      "position": [
+        5024,
+        432
+      ],
+      "id": "db93568d-7a3e-45c3-92cd-219a99679532",
+      "name": "ConversationMemory"
+    },
+    {
+      "parameters": {
+        "schemaType": "manual",
+        "inputSchema": "{\n  \"$schema\": \"http://json-schema.org\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"respuesta\": {\n      \"type\": \"string\",\n      \"description\": \"El mensaje corto y amable que se enviará por WhatsApp al cliente.\"\n    },\n    \"derivar\": {\n      \"type\": \"boolean\",\n      \"description\": \"True si cumple los criterios para pasar a una persona, False de lo contrario.\"\n    },\n    \"motivo\": {\n      \"type\": \"string\",\n      \"description\": \"Si derivar es true, una frase corta explicando por qué. Si es false, dejar vacío.\"\n    },\n    \"resumen\": {\n      \"type\": \"string\",\n      \"description\": \"Si derivar es true, resumen de lo hablado en una sola línea. Si es false, dejar vacío.\"\n    },\n    \"datos\": {\n      \"type\": \"object\",\n      \"properties\": {\n        \"nombre\": { \"type\": \"string\", \"description\": \"Nombre del cliente si ya lo proporcionó.\" },\n        \"horario_preferido\": { \"type\": \"string\", \"description\": \"Día y hora que prefiere para la clase si ya lo dijo.\" },\n        \"interes\": { \"type\": \"string\", \"description\": \"Clase de prueba, clase suelta, paquete o clase privada según corresponda.\" },\n        \"lesion_o_condicion\": { \"type\": \"string\", \"description\": \"Lesión o condición médica mencionada por el cliente.\" }\n      },\n      \"required\": [\"nombre\", \"horario_preferido\", \"interes\", \"lesion_o_condicion\"]\n    }\n  },\n  \"required\": [\"respuesta\", \"derivar\", \"motivo\", \"resumen\", \"datos\"]\n}"
+      },
+      "type": "@n8n/n8n-nodes-langchain.outputParserStructured",
+      "typeVersion": 1.3,
+      "position": [
+        5184,
+        432
+      ],
+      "id": "76e71625-5893-49e1-80d1-a78316954215",
+      "name": "ReplySchema",
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 1000
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 4
+          },
+          "conditions": [
+            {
+              "id": "0711bec4-2a41-4dd2-8099-42918a14ac62",
+              "leftValue": "={{ $('AnswerCustomer').first().json.output.derivar }}",
+              "rightValue": false,
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.4,
+      "position": [
+        5568,
+        192
+      ],
+      "id": "42fd9ded-9149-463e-a378-8317259b8d7f",
+      "name": "NeedsHuman"
+    },
+    {
+      "parameters": {
+        "model": {
+          "__rl": true,
+          "value": "gpt-6-luna",
+          "mode": "list",
+          "cachedResultName": "gpt-6-luna"
+        },
+        "builtInTools": {},
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatOpenAi",
+      "typeVersion": 1.3,
+      "position": [
+        4848,
+        432
+      ],
+      "id": "727a43db-ecb6-4e7b-a798-e0ce2bbbe5d3",
+      "name": "ChatModel / gpt-6-luna"
+    },
+    {
+      "parameters": {
+        "operation": "appendOrUpdate",
+        "documentId": {
+          "__rl": true,
+          "value": "TU_ID_DE_GOOGLE_SHEET",
+          "mode": "id"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "gid=0",
+          "mode": "id"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "telefono": "={{ $('NormalizeInput').first().json.telefono }}",
+            "fecha": "={{ $now.toFormat('yyyy-MM-dd HH:mm') }}",
+            "nombre": "={{ $('AnswerCustomer').item.json.output.datos.nombre }}",
+            "horario_preferido": "={{ $('AnswerCustomer').item.json.output.datos.horario_preferido }}",
+            "interes": "={{ $('AnswerCustomer').item.json.output.datos.interes }}",
+            "lesion_o_condicion": "={{ $('AnswerCustomer').item.json.output.datos.lesion_o_condicion }}",
+            "derivado": "Sí",
+            "motivo": "={{ $('AnswerCustomer').item.json.output.motivo }}",
+            "resumen": "={{ $('AnswerCustomer').item.json.output.resumen }}"
+          },
+          "matchingColumns": [
+            "telefono"
+          ],
+          "schema": [
+            {
+              "id": "fecha",
+              "displayName": "fecha",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "telefono",
+              "displayName": "telefono",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "nombre",
+              "displayName": "nombre",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "horario_preferido",
+              "displayName": "horario_preferido",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "interes",
+              "displayName": "interes",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "lesion_o_condicion",
+              "displayName": "lesion_o_condicion",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "derivado",
+              "displayName": "derivado",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "motivo",
+              "displayName": "motivo",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "resumen",
+              "displayName": "resumen",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        5792,
+        16
+      ],
+      "id": "4cd67394-0ff5-4ae9-82e0-99033b82c384",
+      "name": "SaveLeadData"
+    },
+    {
+      "parameters": {
+        "documentId": {
+          "__rl": true,
+          "value": "TU_ID_DE_GOOGLE_SHEET",
+          "mode": "id"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "gid=0",
+          "mode": "id"
+        },
+        "filtersUI": {
+          "values": [
+            {
+              "lookupColumn": "telefono",
+              "lookupValue": "={{ $('NormalizeInput').first().json.telefono }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        4208,
+        96
+      ],
+      "id": "2b853b71-4091-419d-be22-9f25245a7eff",
+      "name": "GetChatStatus",
+      "alwaysOutputData": true
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": false,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 4
+          },
+          "conditions": [
+            {
+              "id": "1a603de8-ed51-43ca-8140-0bbb081110c8",
+              "leftValue": "={{ $json.derivado }}",
+              "rightValue": "Sí",
+              "operator": {
+                "type": "string",
+                "operation": "equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {
+          "ignoreCase": true
+        }
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.4,
+      "position": [
+        4432,
+        96
+      ],
+      "id": "f7313bb8-168e-4037-ae12-93e9f886fd53",
+      "name": "IsChatMuted"
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.noOp",
+      "typeVersion": 1,
+      "position": [
+        4432,
+        -32
+      ],
+      "id": "3942518c-bdee-42f4-89a9-1c04e1302ded",
+      "name": "SkipMutedChat"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "5f827179-4443-49fb-b3d6-f734124ca9cb",
+              "name": "telefono",
+              "value": "={{ $('ReceiveChatMessage').first().json.body?.message?.from }}",
+              "type": "string"
+            },
+            {
+              "id": "4c05e25a-c1df-4c99-936a-6f3b3c019b72",
+              "name": "mensaje",
+              "value": "={{ $('ReceiveChatMessage').first().json.body?.message?.text?.body }}",
+              "type": "string"
+            },
+            {
+              "id": "8ccc03c6-951b-4630-8df9-a0bbbe56b441",
+              "name": "nombre_perfil",
+              "value": "={{ $('ReceiveChatMessage').first().json.body?.conversation?.contact_name ?? '' }}",
+              "type": "string"
+            },
+            {
+              "id": "7f3b1bd6-5454-48fd-a1e4-af082f3cafbf",
+              "name": "tipo",
+              "value": "={{ $('ReceiveChatMessage').first().json.body?.message?.type }}",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.5,
+      "position": [
+        2192,
+        192
+      ],
+      "id": "64c5f844-9cd8-4e11-a336-916252561894",
+      "name": "NormalizeInput"
+    },
+    {
+      "parameters": {
+        "dataTableId": {
+          "__rl": true,
+          "value": "",
+          "mode": "list",
+          "cachedResultName": "buffer_mensajes"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "telefono": "={{ $('NormalizeInput').first().json.telefono }}",
+            "mensaje": "={{ $('NormalizeInput').first().json.mensaje }}"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "telefono",
+              "displayName": "telefono",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "mensaje",
+              "displayName": "mensaje",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        2416,
+        192
+      ],
+      "id": "a7da7240-7433-49e4-9bcc-9e83ce0abe3b",
+      "name": "SaveToBuffer"
+    },
+    {
+      "parameters": {
+        "amount": 8
+      },
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [
+        2640,
+        192
+      ],
+      "id": "302db739-818a-42a9-8fb0-7206614d3298",
+      "name": "WaitForBurst"
+    },
+    {
+      "parameters": {
+        "operation": "get",
+        "dataTableId": {
+          "__rl": true,
+          "value": "",
+          "mode": "list",
+          "cachedResultName": "buffer_mensajes"
+        },
+        "filters": {
+          "conditions": [
+            {
+              "keyName": "telefono",
+              "keyValue": "={{ $('NormalizeInput').first().json.telefono }}"
+            }
+          ]
+        },
+        "limit": 1,
+        "orderBy": true,
+        "orderByColumn": "id"
+      },
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        2864,
+        192
+      ],
+      "id": "660e243e-154e-42a3-8255-76c67f062f21",
+      "name": "GetLatestMessage"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 4
+          },
+          "conditions": [
+            {
+              "id": "6a0db256-f651-48f0-974e-fa594b7e1661",
+              "leftValue": "={{ $json.id }}",
+              "rightValue": "={{ $('SaveToBuffer').first().json.id }}",
+              "operator": {
+                "type": "number",
+                "operation": "equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.4,
+      "position": [
+        3088,
+        192
+      ],
+      "id": "c8d50b85-ccaa-4943-a76c-e04663d96530",
+      "name": "IsLastMessage"
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.noOp",
+      "typeVersion": 1,
+      "position": [
+        3312,
+        288
+      ],
+      "id": "e6479ea9-55f9-4035-a2ae-7a1b5d83fc13",
+      "name": "StopBurst"
+    },
+    {
+      "parameters": {
+        "operation": "get",
+        "dataTableId": {
+          "__rl": true,
+          "value": "",
+          "mode": "list",
+          "cachedResultName": "buffer_mensajes"
+        },
+        "matchType": "allConditions",
+        "filters": {
+          "conditions": [
+            {
+              "keyName": "telefono",
+              "keyValue": "={{ $('NormalizeInput').first().json.telefono }}"
+            },
+            {
+              "condition": "lte",
+              "keyValue": "={{ $('SaveToBuffer').first().json.id }}"
+            }
+          ]
+        },
+        "returnAll": true,
+        "orderBy": true,
+        "orderByColumn": "id",
+        "orderByDirection": "ASC"
+      },
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        3312,
+        96
+      ],
+      "id": "168b9e74-7879-44aa-b4a7-ce65fa8604c3",
+      "name": "GetPendingMessages"
+    },
+    {
+      "parameters": {
+        "fieldsToSummarize": {
+          "values": [
+            {
+              "aggregation": "concatenate",
+              "field": "mensaje",
+              "separateBy": "\n"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.summarize",
+      "typeVersion": 1.1,
+      "position": [
+        3536,
+        96
+      ],
+      "id": "034425b2-384a-4bb5-9842-6b6b50d6f697",
+      "name": "JoinMessages"
+    },
+    {
+      "parameters": {
+        "operation": "deleteRows",
+        "dataTableId": {
+          "__rl": true,
+          "value": "",
+          "mode": "list",
+          "cachedResultName": "buffer_mensajes"
+        },
+        "matchType": "allConditions",
+        "filters": {
+          "conditions": [
+            {
+              "keyName": "telefono",
+              "keyValue": "={{ $('NormalizeInput').first().json.telefono }}"
+            },
+            {
+              "condition": "lte",
+              "keyValue": "={{ $('SaveToBuffer').first().json.id }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        3760,
+        96
+      ],
+      "id": "c654ede7-58f7-449c-b66e-d6e2382ac07a",
+      "name": "ClearBuffer"
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.limit",
+      "typeVersion": 1,
+      "position": [
+        3984,
+        96
+      ],
+      "id": "06883222-d113-4e49-a4d4-916222526676",
+      "name": "KeepOneItem"
+    },
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "whatsapp-bot-demo",
+        "options": {
+          "rawBody": true
+        }
+      },
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.2,
+      "position": [
+        720,
+        192
+      ],
+      "id": "6fc7af0e-79c4-45d9-a9bb-2874d4d0fc7a",
+      "name": "ReceiveChatMessage"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.kapso.ai/meta/whatsapp/v24.0/TU_PHONE_NUMBER_ID/messages",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\n  \"messaging_product\": \"whatsapp\",\n  \"to\": \"{{ $('NormalizeInput').first().json.telefono }}\",\n  \"type\": \"text\",\n  \"text\": { \"body\": {{ JSON.stringify($('AnswerCustomer').first().json.output.respuesta) }} }\n}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "position": [
+        5328,
+        192
+      ],
+      "id": "ea16182d-ce96-47fd-97b2-0930967d9620",
+      "name": "SendReply"
+    },
+    {
+      "parameters": {
+        "action": "hmac",
+        "binaryData": true,
+        "dataPropertyName": "firma_calculada"
+      },
+      "type": "n8n-nodes-base.crypto",
+      "typeVersion": 2,
+      "position": [
+        976,
+        192
+      ],
+      "id": "77796084-b337-465e-9c0f-2db2a2f5f156",
+      "name": "CalculateSignature"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 4
+          },
+          "conditions": [
+            {
+              "id": "dd02159b-458b-417e-aab8-ec34f8fc69ce",
+              "leftValue": "={{ $json.firma_calculada }}",
+              "rightValue": "={{ $json.headers['x-webhook-signature'] }}",
+              "operator": {
+                "type": "string",
+                "operation": "equals",
+                "name": "filter.operator.equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.4,
+      "position": [
+        1200,
+        192
+      ],
+      "id": "609cb3ac-1988-465b-b62a-f1c4dd018d87",
+      "name": "IsSignatureValid"
+    },
+    {
+      "parameters": {
+        "chatId": "TU_CHAT_ID_DE_TELEGRAM",
+        "text": "⚠️ Firma inválida en el webhook del bot (Kuyay sandbox). Mensaje descartado.",
+        "additionalFields": {}
+      },
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        1424,
+        432
+      ],
+      "id": "fc299167-b6d9-4e78-a93f-bae771feccb7",
+      "name": "NotifyBadSignature"
+    },
+    {
+      "parameters": {
+        "operation": "get",
+        "dataTableId": {
+          "__rl": true,
+          "value": "",
+          "mode": "list",
+          "cachedResultName": "idempotencia"
+        },
+        "filters": {
+          "conditions": [
+            {
+              "keyName": "idempotency_key",
+              "keyValue": "={{ $('ReceiveChatMessage').first().json.headers['x-idempotency-key'] }}"
+            }
+          ]
+        }
+      },
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        1424,
+        192
+      ],
+      "id": "8104906a-4968-4015-b676-c127fca2af49",
+      "name": "CheckDuplicate",
+      "alwaysOutputData": true
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 4
+          },
+          "conditions": [
+            {
+              "id": "b850fcf5-5d22-43c8-9fe0-e85878722dfc",
+              "leftValue": "={{ $json.idempotency_key }}",
+              "rightValue": "",
+              "operator": {
+                "type": "string",
+                "operation": "notEmpty",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.4,
+      "position": [
+        1648,
+        192
+      ],
+      "id": "1ea0f703-a296-48d8-acfe-f62b30feeb6d",
+      "name": "IsDuplicate"
+    },
+    {
+      "parameters": {
+        "dataTableId": {
+          "__rl": true,
+          "value": "",
+          "mode": "list",
+          "cachedResultName": "idempotencia"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "idempotency_key": "={{ $('ReceiveChatMessage').first().json.headers['x-idempotency-key'] }}"
+          },
+          "matchingColumns": [
+            "idempotency_key"
+          ],
+          "schema": [
+            {
+              "id": "idempotency_key",
+              "displayName": "idempotency_key",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.dataTable",
+      "typeVersion": 1.1,
+      "position": [
+        1888,
+        192
+      ],
+      "id": "1d2b2602-4b96-456c-99b8-01167d1ff473",
+      "name": "SaveIdempotencyKey"
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.noOp",
+      "typeVersion": 1,
+      "position": [
+        1888,
+        -64
+      ],
+      "id": "c68dba5c-8be9-4157-9124-9138d7eed32c",
+      "name": "DiscardDuplicate"
+    },
+    {
+      "parameters": {
+        "content": "## Recepción y seguridad\nEntra el webhook de Kapso (cuerpo crudo). Verifica la firma HMAC; si es inválida, descarta y avisa por Telegram. Deduplica los reenvíos con la idempotency key.",
+        "height": 800,
+        "width": 1456,
+        "color": 4
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        640,
+        -128
+      ],
+      "typeVersion": 1,
+      "id": "d552f5fa-cb1e-49cb-a8e5-b77068c68ba3",
+      "name": "Sticky Note3"
+    },
+    {
+      "parameters": {
+        "content": "## Normalización (frontera)\nConvierte el mensaje entrante al formato estándar (teléfono, mensaje, nombre). Es la frontera: de aquí hacia adentro el flujo es igual sin importar el proveedor.",
+        "height": 800,
+        "color": 5
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        2128,
+        -128
+      ],
+      "typeVersion": 1,
+      "id": "1cd5de15-c6b2-4697-8e99-ae5c21bb06d8",
+      "name": "Sticky Note4"
+    },
+    {
+      "parameters": {
+        "content": "## Buffer de ráfagas\n\nJunta varios mensajes seguidos en uno solo: guarda cada mensaje, espera 8 s, y solo el último sigue, une los pendientes y limpia el buffer.",
+        "height": 800,
+        "width": 1728,
+        "color": 6
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        2384,
+        -128
+      ],
+      "id": "2abd0d2b-bbca-452c-8485-6c88ac7a5b6d",
+      "name": "Sticky Note 3"
+    },
+    {
+      "parameters": {
+        "content": "## ¿Chat silenciado?\n\nConsulta en el Sheet si el chat ya fue derivado a una persona. Si está silenciado, el bot no responde.",
+        "height": 800,
+        "width": 480,
+        "color": 2
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        4128,
+        -128
+      ],
+      "id": "0a362f2f-3b39-40e0-b106-92dfb00d4bae",
+      "name": "Sticky Note 4"
+    },
+    {
+      "parameters": {
+        "content": "## Respuesta con IA\n\nCarga la ficha y el tono del negocio, el agente genera la respuesta (modelo + memoria + esquema de salida) y se envía por WhatsApp vía HTTP Request.",
+        "height": 800,
+        "width": 864
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        4624,
+        -128
+      ],
+      "id": "b58df93d-09e3-4cb2-91d0-19723292a7d1",
+      "name": "Sticky Note 5"
+    },
+    {
+      "parameters": {
+        "content": "## Derivación a humano\n\nSi el agente decide derivar, guarda los datos del lead en el Sheet para que María lo atienda.",
+        "height": 800,
+        "width": 432,
+        "color": 3
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        5504,
+        -128
+      ],
+      "id": "75a067ef-58ed-4ecc-afea-b22076752de1",
+      "name": "Sticky Note 6"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "SetBusinessConfig": {
+      "main": [
+        [
+          {
+            "node": "AnswerCustomer",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "AnswerCustomer": {
+      "main": [
+        [
+          {
+            "node": "SendReply",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "ConversationMemory": {
+      "ai_memory": [
+        [
+          {
+            "node": "AnswerCustomer",
+            "type": "ai_memory",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "ReplySchema": {
+      "ai_outputParser": [
+        [
+          {
+            "node": "AnswerCustomer",
+            "type": "ai_outputParser",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "ChatModel / gpt-6-luna": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AnswerCustomer",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "NeedsHuman": {
+      "main": [
+        [
+          {
+            "node": "SaveLeadData",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "GetChatStatus": {
+      "main": [
+        [
+          {
+            "node": "IsChatMuted",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "IsChatMuted": {
+      "main": [
+        [
+          {
+            "node": "SkipMutedChat",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "SetBusinessConfig",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "NormalizeInput": {
+      "main": [
+        [
+          {
+            "node": "SaveToBuffer",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "SaveToBuffer": {
+      "main": [
+        [
+          {
+            "node": "WaitForBurst",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "WaitForBurst": {
+      "main": [
+        [
+          {
+            "node": "GetLatestMessage",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "GetLatestMessage": {
+      "main": [
+        [
+          {
+            "node": "IsLastMessage",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "IsLastMessage": {
+      "main": [
+        [
+          {
+            "node": "GetPendingMessages",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "StopBurst",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "GetPendingMessages": {
+      "main": [
+        [
+          {
+            "node": "JoinMessages",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "JoinMessages": {
+      "main": [
+        [
+          {
+            "node": "ClearBuffer",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "ClearBuffer": {
+      "main": [
+        [
+          {
+            "node": "KeepOneItem",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "KeepOneItem": {
+      "main": [
+        [
+          {
+            "node": "GetChatStatus",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "ReceiveChatMessage": {
+      "main": [
+        [
+          {
+            "node": "CalculateSignature",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "SendReply": {
+      "main": [
+        [
+          {
+            "node": "NeedsHuman",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "CalculateSignature": {
+      "main": [
+        [
+          {
+            "node": "IsSignatureValid",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "IsSignatureValid": {
+      "main": [
+        [
+          {
+            "node": "CheckDuplicate",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "NotifyBadSignature",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "CheckDuplicate": {
+      "main": [
+        [
+          {
+            "node": "IsDuplicate",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "IsDuplicate": {
+      "main": [
+        [
+          {
+            "node": "DiscardDuplicate",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "SaveIdempotencyKey",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "SaveIdempotencyKey": {
+      "main": [
+        [
+          {
+            "node": "NormalizeInput",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "DiscardDuplicate": {
+      "main": [
+        []
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate",
+    "timeSavedMode": "fixed",
+    "callerPolicy": "workflowsFromSameOwner",
+    "availableInMCP": false
+  },
+  "nodeGroups": [],
+  "tags": [
+    {
+      "name": "chatbot"
+    }
+  ]
+}
